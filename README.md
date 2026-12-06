@@ -4,5 +4,5 @@ The webApp primary function is to provide booking for the existing Rábaközi KF
 Members: 
 Horváth Roland https://rolandfrolz-afk.github.io/vizsgaremek/pages/horvath-roland.html, 
 Rábaközi Tamás https://rolandfrolz-afk.github.io/vizsgaremek/pages/rabakozi-tamas.html
-Schneider Zétény
+Schneider Zétény https://rolandfrolz-afk.github.io/vizsgaremek/pages/schneider-zeteny.html
 Leader: Horváth Roland

@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Petőfi Sándor", "email": "petofi.sandor@example.com", "phone": "+36 1 123 4567", "password": "petofi_sandor126", "theme": "dark" },
+  { "id": 2, "name": "Benedek Elek", "email": "benedek.elek@example.com", "phone": "+36 1 123 4568", "password": "benedek_elek128", "theme": "light" },
+  { "id": 3, "name": "Madár Sándor Olivér", "email": "madar.sandor.oliver@example.com", "phone": "+36 1 123 4569", "password": "madar_sandor129", "theme": "dark" },
+  { "id": 4, "name": "Porga Csaba", "email": "porga.csaba@example.com", "phone": "+36 1 123 4570", "password": "porga_csaba130", "theme": "light" }
+  
+]
