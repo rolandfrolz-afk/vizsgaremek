@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="./css/services.css" type="text/css">
     <link rel="stylesheet" href="./css/footer.css" type="text/css">
     <link rel="stylesheet" href="./css/dialog.css" type="text/css">
+    <link rel="stylesheet" href="./css/signin-signup.css" type="text/css">
     <title>Rábaközi Gumiszerviz</title>
     
 </head>
@@ -82,6 +83,71 @@
             <a href="#booking"><img src="./pics/calendar-icon.svg" alt="Naptár ikon"> Időpontfoglalás</a>
             <button class="later-btn">Később</button>
         </dialog>
+
+        <section id="signin-wrapper">
+            
+            <button id="">Bejelentkezés</button>
+            <button id="">Regisztráció</button>
+
+            <form id="signup-form">
+
+                <h2>Hozd létre a fiókod</h2>
+                <p>Kezeld az autóidat és az időpontjaidat.</p>
+
+                <label for="last-name-signup">Vezetéknév</label>
+                <input type="text" id="last-name-signup" required placeholder="Nagy">
+
+                <label for="first-name-signup">Keresztnév</label>
+                <input type="text" id="first-name-signup" required placeholder="János">
+
+                <label for="">E-mail cím</label>
+                <input type="email" id="email-signup" required placeholder="minta123@gmail.com">
+
+                <label for="phone-signup">Telefonszám</label>
+                <input type="tel" id="phone-signup" required placeholder="+36 30 123 4567">
+
+                <label for="password-signup">Jelszó</label>
+                <input type="password" id="password-signup" required>
+                <button type="button">👁️</button> <!-- Jelszó megjelenítése -->
+
+                <input type="checkbox" id="data-handling-consent" required>
+                <label for="data-handling-consent">Elfogadom az <a href="">adatkezelési tájékoztatót</a></label>
+
+                <button type="submit" id="signup-btn-form">Fiók létrehozása</button>
+                <p>Már van fiókod? <a href="">Bejelentkezés</a></p>
+
+
+            </form>
+
+            <form id="signin-form">
+
+                <h2>Üdv újra!</h2>
+                <p>Jelentkezz be a fiókodba.</p>
+
+                <div>
+                    <label for="">E-mail cím</label>
+                    <input type="email" id="email-signup" required placeholder="minta123@gmail.com">
+
+                </div>
+
+                <label for="password-signup">Jelszó</label>
+                <input type="password" id="password-signup" required>
+                <button type="button">👁️</button> <!-- Jelszó megjelenítése -->
+
+                <a href="">Elfelejtett jelszó?</a>
+
+                <button type="submit" id="signin-btn-form">Bejelentkezés</button>
+
+                <p>Még nincs fiókod? <a href="">Regisztráció</a></p>
+
+
+
+
+            </form>
+
+        </section>
+
+
 
         <div class="jump" id="about-jump"></div>
         <section id="about">

@@ -1,0 +1,21 @@
+#signin-wrapper{
+    position: fixed;
+    top: 40%;
+    left: 50%; transform: translateX(-50%);
+    padding: 1rem;
+    background-color: var(--cardBg);
+    border-radius: 8px;
+}
+
+#signin-wrapper input{width: 50%; padding: .5rem; display: block;}
+
+#signup-form{
+    display: none;
+}
+
+#signin-form div{
+    
+    display: flex; margin: auto;
+    
+}
+#signin-form{display: block; margin: auto;}
