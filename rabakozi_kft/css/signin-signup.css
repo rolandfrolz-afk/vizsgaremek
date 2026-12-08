@@ -1,21 +1,101 @@
-#signin-wrapper{
+#form-wrapper{
+    display: block;
     position: fixed;
-    top: 40%;
+    top: 10%;
     left: 50%; transform: translateX(-50%);
+    z-index: 1000;
     padding: 1rem;
+    width: 50%;
     background-color: var(--cardBg);
     border-radius: 8px;
 }
 
-#signin-wrapper input{width: 50%; padding: .5rem; display: block;}
+#form-wrapper input{
+    padding: 1rem;
+    border-radius: 8px;
+    border: solid 1px var(--borderColor);
+    background-color: var(--secondaryCardBg);
+}
+
+#signin-form{display: none;}
 
 #signup-form{
-    display: none;
+    display: block;
+    margin: auto;
+    width: 50%;
 }
 
-#signin-form div{
-    
-    display: flex; margin: auto;
+
+.input-wrapper{
+    display: flex;
+    flex-direction: column;
+        align-items: center;
+    gap: .5rem;
+}
+
+.input-wrapper div:not(.not-column){
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
     
 }
-#signin-form{display: block; margin: auto;}
+
+#signup-form p:nth-of-type(1){
+    margin-top: 0;
+    color: var(--secondaryTxt);
+}
+
+#signup-form h2:nth-of-type(1){
+    margin-bottom: 0;
+}
+
+#signin-up-form-btn{
+    display: flex;
+    justify-content: center;
+    gap: .5rem;
+    border: solid 1px var(--borderColor);
+    border-radius: 8px;
+    padding: .3rem;
+}
+
+#form-wrapper .input-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    border-radius: 8px;
+    border: solid 1px var(--borderColor);
+    background-color: var(--secondaryCardBg);
+    width: fit-content; 
+    position: relative;
+    
+}
+
+#form-wrapper .input-div input{
+    border: none;
+    padding: 1rem 1rem 1rem 0;
+    outline: none;
+    border-radius: 8px;
+    width: 300px;
+    color: var(--mainTxt);
+    z-index: 99;
+
+}
+
+#form-wrapper .input-div img{
+    vertical-align: middle;
+    margin-left: .3rem;
+    margin-right: .3rem;
+}
+
+#show-password-btn{
+    position: absolute;
+    right: 3px;
+    top: 50%; transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 100;
+}
+
+#form-wrapper .input-div:focus-within{
+    border: 1px solid var(--labelTxt);
+}
