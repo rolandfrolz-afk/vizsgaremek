@@ -168,22 +168,58 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 
 /*LIGTHMODE/DARKMODE GOMB*/
 /*-------------------*/
+#themeButton-wrapper{
+    display: block;
+    position: relative;
+    margin-right: auto;
+    background-color: var(--cardBg);
 
-#themeButton{
+    width: 85px;
+    height: 40px;
+    border-radius: 20px;
+}
+#themeButton-wrapper::before{
+    content: "";
+    position: absolute;
+    top: 50%; transform: translateY(-50%);
+    right: var(--before-right); /* a második érték a tartalék */
+
+    display: block;
+    width: 35px; height: 35px;
+    background-color: var(--secondaryButtonBg);
+    border-radius: 50%;
+
+    transition: all .2s ease-in-out;
+}
+
+#themeButton-wrapper.active-theme::before{
+    right: var(--before-right-active);
+}
+
+#themeButton-wrapper button{
     background: none; border: none;
-    position: absolute; top: 43px; right: 100px;
+    position: absolute;
+    top: 50%; transform: translateY(-50%);
     padding: 0;
     z-index: 1000;
 
     transition: all; transition-delay: 1.s; transition-duration: .3s;
 }
-#themeButton:hover{
-    /*transform: translateY(-50%) rotate(180deg);*/
+#themeButton-wrapper button:hover{
+   
     cursor: pointer;
 }
 
-#themeButton img{
-    width: 40px; height: 40px;
+#lightmodeButton{
+    right: 2px;
+}
+#darkmodeButton{
+    left: 2px;
+}
+
+
+#themeButton-wrapper img{
+    width: 30px; height: 30px;
     display: block;
 }
 
