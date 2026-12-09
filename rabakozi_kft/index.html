@@ -84,110 +84,113 @@
             <button class="later-btn">Később</button>
         </dialog>
 
+        
         <section id="form-wrapper">
-            
-            <div id="signin-up-form-btn">
-                <button id="">Bejelentkezés</button>
-                <button id="">Regisztráció</button>
-            </div>
+            <div class="form-contents">
+                <img src="./pics/logo.svg" alt="logo" id="form-logo">
 
-            <form id="signup-form">
+                <div id="signin-up-form-btn">
+                    <button id="signin-toggle-btn">Bejelentkezés</button>
+                    <button id="signup-toggle-btn" class="active-form-btn-bg">Regisztráció</button>
+                </div>
 
-                <h2>Hozd létre a fiókod</h2>
-                <p>Kezeld az autóidat és az időpontjaidat.</p>
+                <form id="signup-form">
 
-                <div class="input-wrapper">
-                    <div>
-                        <label for="last-name-signup">Vezetéknév</label>
-                        <div class="input-div">
-                            <label for="last-name-signup"><img src="./pics/name-icon.svg" alt="név ikon"></label>
-                            <input type="text" id="last-name-signup" required placeholder="Nagy">
+                    <h2>Hozd létre a fiókod</h2>
+                    <p>Kezeld az autóidat és az időpontjaidat.</p>
+
+                    <div class="input-wrapper">
+                        <div>
+                            <label for="last-name-signup">Vezetéknév</label>
+                            <div class="input-div">
+                                <label for="last-name-signup"><img src="./pics/name-icon.svg" alt="név ikon"></label>
+                                <input type="text" id="last-name-signup" required placeholder="Nagy">
+                            </div>
+
                         </div>
+        
+                        <div>
+                            <label for="first-name-signup">Keresztnév</label>
+                            <div class="input-div">
+                                <label for="first-name-signup"><img src="./pics/name-icon.svg" alt="név ikon"></label>
+                                <input type="text" id="first-name-signup" required placeholder="János">
+                            </div>
 
-                    </div>
-    
-                    <div>
-                        <label for="first-name-signup">Keresztnév</label>
-                        <div class="input-div">
-                            <label for="first-name-signup"><img src="./pics/name-icon.svg" alt="név ikon"></label>
-                            <input type="text" id="first-name-signup" required placeholder="János">
                         </div>
+        
+                        <div>
+                            <label for="email-signup">E-mail cím</label>
+                            <div class="input-div">
+                                <label for="email-signup"><img src="./pics/email-icon.svg" alt="email ikon"></label>
+                                <input type="email" id="email-signup" required placeholder="minta123@gmail.com">
+                            </div>
 
-                    </div>
-    
-                    <div>
-                        <label for="email-signup">E-mail cím</label>
-                        <div class="input-div">
-                            <label for="email-signup"><img src="./pics/email-icon.svg" alt="email ikon"></label>
-                            <input type="email" id="email-signup" required placeholder="minta123@gmail.com">
-                        </div>
-
-                    </div>
-                    
-                    <div>
-                        <label for="phone-signup">Telefonszám</label>
-
-                        <div class="input-div">
-                            <label for="phone-signup"><img src="./pics/telephone-icon.svg" alt="telefon ikon"></label>
-                            <input type="tel" id="phone-signup" required placeholder="+36 30 123 4567">
                         </div>
                         
-                    </div>
-                    
-                    <div>
-                        <label for="password-signup">Jelszó</label>
-                        <div class="input-div">
-                            <label><img src="./pics/lock.svg" alt="lakat ikon"></label>
-                            <input type="password" id="password-signup" required>
-                            <img src="./pics/eye-icon.svg" id="show-password-btn" alt="szemm ikon"> <!-- Jelszó megjelenítése -->
+                        <div>
+                            <label for="phone-signup">Telefonszám</label>
+
+                            <div class="input-div">
+                                <label for="phone-signup"><img src="./pics/telephone-icon.svg" alt="telefon ikon"></label>
+                                <input type="tel" id="phone-signup" required placeholder="+36 30 123 4567">
+                            </div>
+                            
+                        </div>
+                        
+                        <div>
+                            <label for="password-signup">Jelszó</label>
+                            <div class="input-div">
+                                <label><img src="./pics/lock.svg" alt="lakat ikon"></label>
+                                <input type="password" id="password-signup" required>
+                                <img src="./pics/eye-icon.svg" id="show-password-btn" alt="szemm ikon"> <!-- Jelszó megjelenítése -->
+
+                            </div>
+
+                        </div>
+                        
+                        <div class="not-column">
+
+                            <input type="checkbox" id="data-handling-consent" required>
+                            <label for="data-handling-consent">Elfogadom az <a href="">adatkezelési tájékoztatót</a></label>
 
                         </div>
 
+
                     </div>
                     
-                    <div class="not-column">
 
-                        <input type="checkbox" id="data-handling-consent" required>
-                        <label for="data-handling-consent">Elfogadom az <a href="">adatkezelési tájékoztatót</a></label>
+                    <button type="submit" id="signup-btn-form">Fiók létrehozása</button>
+                    <p>Már van fiókod? <a href="">Bejelentkezés</a></p>
+
+
+                </form>
+                
+                <form id="signin-form">
+
+                    <h2>Üdv újra!</h2>
+                    <p>Jelentkezz be a fiókodba.</p>
+
+                    <div>
+                        <label for="">E-mail cím</label>
+                        <input type="email" id="email-signup" required placeholder="minta123@gmail.com">
 
                     </div>
 
+                    <label for="password-signup">Jelszó</label>
+                    <input type="password" id="password-signup" required>
+                    <button type="button">👁️</button> <!-- Jelszó megjelenítése -->
 
-                </div>
-                
+                    <a href="">Elfelejtett jelszó?</a>
 
-                <button type="submit" id="signup-btn-form">Fiók létrehozása</button>
-                <p>Már van fiókod? <a href="">Bejelentkezés</a></p>
+                    <button type="submit" id="signin-btn-form">Bejelentkezés</button>
 
-
-            </form>
-
-            <form id="signin-form">
-
-                <h2>Üdv újra!</h2>
-                <p>Jelentkezz be a fiókodba.</p>
-
-                <div>
-                    <label for="">E-mail cím</label>
-                    <input type="email" id="email-signup" required placeholder="minta123@gmail.com">
-
-                </div>
-
-                <label for="password-signup">Jelszó</label>
-                <input type="password" id="password-signup" required>
-                <button type="button">👁️</button> <!-- Jelszó megjelenítése -->
-
-                <a href="">Elfelejtett jelszó?</a>
-
-                <button type="submit" id="signin-btn-form">Bejelentkezés</button>
-
-                <p>Még nincs fiókod? <a href="">Regisztráció</a></p>
+                    <p>Még nincs fiókod? <a href="">Regisztráció</a></p>
 
 
 
 
-            </form>
-
+                </form>
+            </div>
         </section>
 
 

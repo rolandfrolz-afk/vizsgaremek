@@ -5,9 +5,25 @@
     left: 50%; transform: translateX(-50%);
     z-index: 1000;
     padding: 1rem;
-    width: 50%;
-    background-color: var(--cardBg);
+    width: 500px;
+    height: 85%;
     border-radius: 8px;
+    border: solid 2px var(--borderColor);
+    background-color: var(--bodyBg);
+    overflow-y: auto;
+    
+    
+}
+
+.form-contents{
+    background-color: var(--cardBg);
+    padding: 1rem;
+    border-radius: 8px;
+    border: solid 2px var(--borderColor);
+}
+
+#form-wrapper::-webkit-scrollbar-track {
+    background: transparent;
 }
 
 #form-wrapper input{
@@ -15,6 +31,7 @@
     border-radius: 8px;
     border: solid 1px var(--borderColor);
     background-color: var(--secondaryCardBg);
+
 }
 
 #signin-form{display: none;}
@@ -22,15 +39,15 @@
 #signup-form{
     display: block;
     margin: auto;
-    width: 50%;
+    width: 70%;
 }
 
 
 .input-wrapper{
     display: flex;
     flex-direction: column;
-        align-items: center;
-    gap: .5rem;
+    align-items: center;
+    gap: 1rem;
 }
 
 .input-wrapper div:not(.not-column){
@@ -50,12 +67,68 @@
 }
 
 #signin-up-form-btn{
-    display: flex;
-    justify-content: center;
-    gap: .5rem;
+    margin: auto;
+    border: solid 1.5px var(--borderColor);
+    border-radius: 8px;
+    background-color: var(--bodyBg);
+    padding: .3rem;
+    width: 330px;
+    height: 65px;
+    margin-top: .75rem;
+    position: relative;
+
+}
+
+#signin-up-form-btn::before{
+    content: "";
+    position: absolute;
+    right: 0px;
+    width: 165px;
+    height: 60px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: var(--labelTxt);
+    border-radius: 8px;
+    transition: all .3s ease-in-out;
+}
+
+#signin-up-form-btn.active-form-btn::before{
+    right: calc(100% - 165px);
+}
+
+.active-form-btn-bg{
+    background-color: var(--labelTxt) !important;
+}
+
+
+#signin-up-form-btn button{
+    font-size: 18px;
     border: solid 1px var(--borderColor);
     border-radius: 8px;
-    padding: .3rem;
+    background-color: var(--bodyBg);
+    color: var(--mainTxt);
+    padding: .8rem 1.7rem .8rem 1.7rem;
+    
+    transition: background-color 0.2s 0.1s !important;
+    position: absolute;
+    width: 155px;
+}
+
+#signin-up-form-btn button:hover{
+    background-color: var(--cardBg);
+    cursor: pointer;
+}
+
+#signin-toggle-btn{
+    left: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+#signup-toggle-btn{
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
 }
 
 #form-wrapper .input-div{
@@ -98,4 +171,16 @@
 
 #form-wrapper .input-div:focus-within{
     border: 1px solid var(--labelTxt);
+}
+
+#form-logo{
+    display: block;
+    width: 65%;
+    margin: auto;
+
+    
+}
+
+#data-handling-consent{
+
 }
