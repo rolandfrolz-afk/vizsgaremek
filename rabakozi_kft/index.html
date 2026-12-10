@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="./css/services.css" type="text/css">
     <link rel="stylesheet" href="./css/footer.css" type="text/css">
     <link rel="stylesheet" href="./css/dialog.css" type="text/css">
+    <link rel="stylesheet" href="./css/booking.css" type="text/css">
     <title>Rábaközi Gumiszerviz</title>
     
 </head>
@@ -169,6 +170,63 @@
             </div>
         </section>
         
+        <div class="jump" id="booking-jump"></div>
+        <section id="booking">
+            <h2>Időpontfoglalás</h2>
+            <span class="yellow-divider"></span>
+
+            <form id="booking-form">
+                <h3>Meggyőztünk? Foglalj időpontot</h3>
+
+                <article id="form-services-container">
+                    <h4>Szolgáltatás</h4>
+
+                    <div id="form-services-wrapper">
+    
+                        <div>
+                            <label for="tyre-change-repair">Gumicsere és javítás(45p)</label>
+                            <input type="checkbox" name="tyre-change-repair" id="tyre-change-repair">
+                        </div>
+    
+                        <div>
+                            <label for="tyre-balancing">Kiegyensúlyozás</label>
+                            <input type="checkbox" name="tyre-balancing" id="tyre-balancing">
+                        </div>
+    
+                        <div>
+                            <label for="tyre-storing">Gumi tárolás</label>
+                            <input type="checkbox" name="tyre-storing" id="tyre-storing">
+                        </div>
+    
+                        <div>
+                            <label for="tyre-sale">Gumi értékesítés</label>
+                            <input type="checkbox" name="tyre-sale" id="tyre-sale">
+                        </div>
+    
+                    </div>
+                </article>
+
+
+                <article id="form-car-selection-wrapper">
+                    <label for="form-car-selection">Válaszd ki az autódat:</label>
+                    <select name="" id="form-car-selection">
+                        <!-- EGYMÁSBA ÁGYAZÁS: display none és display blockkal. a kiválasztott érték dönti el mi jelenik meg következőre -->
+                        <option value="bmw">BMW</option>
+                        <option value="audi">AUDI</option>
+                    </select>
+                </article>
+
+                <article id="form-comment-wrapper">
+                    <h4>Megjegyzés</h4>
+                    <textarea name="" id="form-comment"></textarea>
+                </article>
+
+                <button id="booking-btn" type="submit">Foglalás</button>
+            </form>
+
+        </section>
+
+
         <div class="jump" id="feedbacks-jump"></div>
         <section id="feedbacks">
             <h2>Vélemények</h2>

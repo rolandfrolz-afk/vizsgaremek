@@ -1,0 +1,33 @@
+#booking{
+    width: 100%;
+    background-color: var(--secondaryBodyBg);
+    padding: 1rem;
+}
+#booking h2{
+    text-align: center;
+    font-size: 44px;
+    font-weight: 900;
+    margin-bottom: 0;
+}
+
+
+#booking-form{
+    padding: 1rem;
+    border-radius: 8px;
+    background-color: var(--cardBg);
+    width: 70%;
+    margin: auto;
+
+
+}
+
+#booking-form h3{
+    font-size: 24px;
+}
+
+#form-services-wrapper{
+    display: flex;
+    gap: 1rem;
+    font-size: 18px;
+    justify-content: center;
+}
