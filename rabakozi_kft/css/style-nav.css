@@ -305,6 +305,7 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 {
     #hamburger-nav-logo{text-align: center; width: 200px; margin: 0; margin-bottom: 1rem;}
     #nav-logo{margin-left: 0;}
+    #nav-logo img{width: 200px; height: auto;}
 }
 
 /*EZ FELÜLÍRJA A TÖBBI LI-hez KÉPEST EZÉRT LEGYEN ALUL*/
