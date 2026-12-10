@@ -10,6 +10,9 @@
     --secondaryCardBg: rgb(39, 38, 38);
     --iconBg: #2b2110;
     
+    --themeToggleBg: #4D4D4D;
+    --themeWrapperBg: rgb(54, 53, 53);
+    --themeWrapperBorder: rgb(68, 68, 68);
     
     --footerBg: #1b1b1b;
     --footerCardBg: rgb(39, 38, 38);
@@ -64,7 +67,10 @@
     --secondaryCardBg: #fffcf5;
     --iconBg: #FFF1CC;
     
-    
+    --themeToggleBg: #ffdb77ac;
+    --themeWrapperBg: #fff4d7;
+    --themeWrapperBorder: #a56b002e;
+
     --footerBg: white;
     --footerCardBg: #fffdfa;
     --footerCardShadow: #fffced;

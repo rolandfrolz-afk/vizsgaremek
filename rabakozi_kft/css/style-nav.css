@@ -168,15 +168,23 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 
 /*LIGTHMODE/DARKMODE GOMB*/
 /*-------------------*/
+#themeButton-position-wrapper{
+    position: absolute;
+    left: 50%; transform: translateX(-50%);
+    top: 35px;
+    
+}
+
+
 #themeButton-wrapper{
     display: block;
     position: relative;
     margin-right: auto;
-    background-color: var(--cardBg);
-
+    background-color: var(--themeWrapperBg);
     width: 85px;
     height: 40px;
     border-radius: 20px;
+    border: 1px solid var(--themeWrapperBorder);
 }
 #themeButton-wrapper::before{
     content: "";
@@ -186,7 +194,7 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 
     display: block;
     width: 35px; height: 35px;
-    background-color: var(--secondaryButtonBg);
+    background-color: var(--themeToggleBg);
     border-radius: 50%;
 
     transition: all .2s ease-in-out;
