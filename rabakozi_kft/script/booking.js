@@ -33,3 +33,162 @@ bookingComment.addEventListener("input", ()=>{
    
 })
 
+
+/*NAPTÁR*/ 
+const YEAR = 2026
+const bookingMonthOutput = document.querySelector("#booking-calendar-month")
+const bookingCalendar = document.querySelector("#booking-calendar")
+
+const currentDate = new Date();
+let currentYear = currentDate.getFullYear();
+
+let calendarMonths = 
+{
+    1: ["Január",31],
+    2: ["Február",currentYear % 4 === 0 ? 29: 28],
+    3: ["Március",31],
+    4: ["Április",30],
+    5: ["Május",31],
+    6: ["Június",30],
+    7: ["Július",31],
+    8: ["Augusztus",31],
+    9: ["Szeptember",30],
+    10: ["Október",31],
+    11: ["November",30],
+    12: ["December",31]
+
+}
+let dayNames = ["Vasárnap", "Hétfő", "Kedd","Szerda", "Csütörtök", "Péntek", "Szombat"]
+//NAPTÁR ALAPHELYZETE
+
+let currentMonth = currentDate.getMonth() +1
+let currentDay = currentDate.getDate()
+function setupCurrDate(){
+    bookingMonthOutput.textContent = YEAR+" "+calendarMonths[currentMonth][0] 
+    
+    
+    for (let index = 1; index <= calendarMonths[currentMonth][1]; index++) {
+        //milyen napra esik
+        let d = new Date(`${YEAR}.${currentMonth}.${index}`)
+        let dayName = dayNames[d.getDay()]
+    
+        //a korábbi napokat elhalványítjuk és ki is kapcsoljuk
+        let className = ""
+        if(index < currentDay){
+            className = "pastDay"
+        }
+        bookingCalendar.innerHTML += 
+        `
+        <div class="${className}" id="date_${YEAR}-${currentMonth}-${index}">
+            <p>${index}</p>
+            <p>${dayName}</p>
+        </div>
+        `
+    }
+    daySelection()
+
+}
+setupCurrDate()
+
+/*
+let table = document.querySelector("#booking-calendar tbody")
+
+for (let i = 1; i <= calendarMonths[currentMonth][1]; i++) {
+    let row = `<tr>`
+    for (let j = 1; j <= 7; j++) {
+        row+= `<td>${j}</td>`
+        
+    }
+    row += "</td>"
+    table.innerHTML += row
+    
+}*/
+
+
+
+/*ELŐRE ÉS VISSZA GOMB*/
+
+let calendarBackBtn = document.querySelector("#calendar-back-btn")
+let calendarForwardBtn = document.querySelector("#calendar-forward-btn")
+
+let month = currentMonth    
+calendarForwardBtn.addEventListener("click",()=>{
+
+    if(month === 12){
+        calendarForwardBtn.disabled = true
+        return
+    }
+    bookingCalendar.innerHTML = ""
+    month++
+    if(month === currentMonth){
+        setupCurrDate()
+        return
+    }
+
+    for (let index = 1; index <= calendarMonths[month][1]; index++) {
+        //milyen napra esik
+        let d = new Date(`${YEAR}.${month}.${index}`)
+        let dayName = dayNames[d.getDay()]
+        bookingCalendar.innerHTML += 
+        `
+        <div id="date_${YEAR}-${month}-${index}">
+            <p>${index}</p>
+            <p>${dayName}</p>
+        </div>
+        `
+    }
+    bookingMonthOutput.textContent = YEAR+" "+calendarMonths[month][0]
+    
+    calendarBackBtn.disabled = false
+
+    /*NAPOK KIVÁLASZTÁSA*/
+    daySelection()
+
+})
+
+calendarBackBtn.addEventListener("click",()=>{
+    if(month === 1){
+        calendarBackBtn.disabled = true
+        return
+    }
+    bookingCalendar.innerHTML = ""
+    month--
+    
+    if(month === currentMonth){
+        setupCurrDate()
+        return
+    }
+    for (let index = 1; index <= calendarMonths[month][1]; index++) {
+        //milyen napra esik
+        let d = new Date(`${YEAR}.${month}.${index}`)
+        let dayName = dayNames[d.getDay()]
+        bookingCalendar.innerHTML += 
+        `
+        <div id="date_${YEAR}-${month}-${index}">
+            <p>${index}</p>
+            <p>${dayName}</p>
+        </div>
+        `
+    }
+    bookingMonthOutput.textContent = YEAR+" "+calendarMonths[month][0]
+    calendarForwardBtn.disabled = false
+
+    /*NAPOK KIVÁLASZTÁSA*/
+    daySelection()
+})
+
+/*NAPOK KIVÁLASZTÁSA*/
+function daySelection(){
+    let days = document.querySelectorAll("#booking-calendar div")
+    
+    for (const day of days) {
+        day.addEventListener("click", ()=>{
+            console.log(day.classList)
+            day.classList.toggle("booking-active-day")
+        })
+    }
+
+}
+
+
+

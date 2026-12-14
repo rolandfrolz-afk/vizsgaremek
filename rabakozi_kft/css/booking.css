@@ -76,11 +76,11 @@
 
 #form-services-container{
     margin-bottom: 2rem;
+    padding: 1rem;
 }
 
-#form-services-container h4{
-    margin-bottom: 0;
-    padding: 1rem;
+#booking-form h4{
+    margin-bottom: .5rem;
     font-size: 24px;
 }
 
@@ -88,7 +88,6 @@
     width: 50%;
     padding: 1rem;
 }
-#form-car-selection-wrapper h4{font-size: 24px; margin: 0; margin-bottom: .5rem;}
 #form-car-selection-wrapper select{
     position: relative;
     display: block;
@@ -108,9 +107,7 @@
 
 
 #form-comment-wrapper{padding: 1rem; width: 50%;}
-#form-comment-wrapper h4{
-    font-size: 24px; margin: 0; margin-bottom: .5rem;
-}
+
 
 #form-comment-wrapper textarea{
     resize: none;
@@ -149,4 +146,36 @@
     color: var(--closedDot);
     margin-top: 0;
     font-size: 14px;
+}
+
+
+
+
+#booking-calendar-container{
+    padding: 1rem;
+}
+
+#booking-calendar{
+    display: flex;
+    flex-flow: wrap row;
+    justify-content: flex-start;
+    gap: 1rem;
+}
+#booking-calendar div p{margin: 0;}
+#booking-calendar div{
+    flex-basis: 15%;
+    padding: 1rem;
+    background-color: var(--secondaryCardBg);
+    border: 1px solid var(--borderColor);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#booking-calendar .pastDay{
+    background-color: var(--cardBg);
+}
+
+#booking-calendar .booking-active-day{
+    border-color: var(--labelTxt);
+    background-color: var(--labelBg);
 }
