@@ -144,3 +144,9 @@
     background-color: var(--cardBg);
     cursor: pointer;
 }
+
+#form-comment-error{
+    color: var(--closedDot);
+    margin-top: 0;
+    font-size: 14px;
+}

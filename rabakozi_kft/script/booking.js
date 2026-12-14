@@ -21,4 +21,15 @@ for (const div of serviceDiv) {
     })
 }
 
+/*TÚL SOK KARAKTER A COMMENT MEZŐBEN*/ 
+let bookingComment = document.querySelector("#form-comment")
+let bookingCommentErrorOutput = document.querySelector("#form-comment-error")
+
+bookingComment.addEventListener("input", ()=>{
+    let comment = bookingComment.value
+    if(comment.length >= 150){bookingCommentErrorOutput.textContent = "Max. 150 karakter!";}
+    else{bookingCommentErrorOutput.textContent = ""}
+
+   
+})
 
