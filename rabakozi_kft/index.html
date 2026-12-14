@@ -39,7 +39,7 @@
             <li id="hamburger-nav-logo-item"><a id="hamburger-nav-logo" href="#"><img src="./pics/logo.svg" alt=""></a></li>
             <li class="hamburger-nav-elements first-li"><a href="#about-jump">Rólunk</a></li><!-- A logo legyen amire rákattintva a főoldalra jutunk -->
             <li class="hamburger-nav-elements"><a href="#services-jump">Szolgáltatások</a></li>
-            <li class="hamburger-nav-elements"><a href="#booking-jump">Időpont foglalás</a></li>
+            <li class="hamburger-nav-elements"><a href="#booking-jump">Időpontfoglalás</a></li>
             <li class="hamburger-nav-elements last-li"><a href="#footer-jump">Kapcsolat</a></li>
             
             
@@ -177,29 +177,33 @@
 
             <form id="booking-form">
                 <h3>Meggyőztünk? Foglalj időpontot</h3>
-
+                <p>Válaszd ki a szolgáltatást, az autódat és a számodra megfelelő időpontot.</p>
                 <article id="form-services-container">
-                    <h4>Szolgáltatás</h4>
+                    <h4>Szolgáltatás <span>(kötelező)</span></h4>
 
                     <div id="form-services-wrapper">
     
                         <div>
-                            <label for="tyre-change-repair">Gumicsere és javítás(45p)</label>
+                            <img src="./pics/csere-es-javitas.svg" alt="Villáskulcs ikon">
+                            <p>Gumicsere és javítás</p>
                             <input type="checkbox" name="tyre-change-repair" id="tyre-change-repair">
                         </div>
     
                         <div>
-                            <label for="tyre-balancing">Kiegyensúlyozás</label>
+                            <img src="./pics/kiegyensulyozas.svg" alt="Kiegyensúlyozás ikon">
+                            <p>Kiegyensúlyozás</p>
                             <input type="checkbox" name="tyre-balancing" id="tyre-balancing">
                         </div>
     
                         <div>
-                            <label for="tyre-storing">Gumi tárolás</label>
+                            <img src="./pics/tarolas.svg" alt="Tárolás ikon">
+                            <p>Gumi tárolás</p>
                             <input type="checkbox" name="tyre-storing" id="tyre-storing">
                         </div>
     
                         <div>
-                            <label for="tyre-sale">Gumi értékesítés</label>
+                            <img src="./pics/ertekesites.svg" alt="Értékesítés ikon">
+                            <p>Gumi értékesítés</p>
                             <input type="checkbox" name="tyre-sale" id="tyre-sale">
                         </div>
     
@@ -208,7 +212,7 @@
 
 
                 <article id="form-car-selection-wrapper">
-                    <label for="form-car-selection">Válaszd ki az autódat:</label>
+                    <label for="form-car-selection"><h4>Válaszd ki az autódat <span>(kötelező)</span></h4></label>
                     <select name="" id="form-car-selection">
                         <!-- EGYMÁSBA ÁGYAZÁS: display none és display blockkal. a kiválasztott érték dönti el mi jelenik meg következőre -->
                         <option value="bmw">BMW</option>
@@ -217,8 +221,8 @@
                 </article>
 
                 <article id="form-comment-wrapper">
-                    <h4>Megjegyzés</h4>
-                    <textarea name="" id="form-comment"></textarea>
+                    <h4>Megjegyzés <span>(nem kötelező)</span></h4>
+                    <textarea name="" id="form-comment" maxlength="150" placeholder="Pl. milyen gumit szeretnél, vagy van-e valami extra kérés…"></textarea>
                 </article>
 
                 <button id="booking-btn" type="submit">Foglalás</button>
@@ -383,5 +387,6 @@
 <script src="./script/nav.js"></script>
 <script src="./script/ratings.js"></script>
 <script src="./script/discount.js"></script>
+<script src="./script/booking.js"></script>
 </body>
 </html>

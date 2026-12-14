@@ -12,7 +12,7 @@
 
 
 #booking-form{
-    padding: 1rem;
+    padding: 1rem .5rem;
     border-radius: 8px;
     background-color: var(--cardBg);
     width: 70%;
@@ -20,14 +20,127 @@
 
 
 }
-
 #booking-form h3{
     font-size: 24px;
+    margin-bottom: .5rem;
 }
+
+#booking-form>p:nth-of-type(1){
+    margin: 0; margin-bottom: 1rem; 
+    color: var(--secondaryTxt);
+
+}
+
+#booking-form h4 span{
+    font-size: 16px;
+    color: var(--secondaryTxt);
+}
+
 
 #form-services-wrapper{
     display: flex;
+    flex-flow: row wrap;
     gap: 1rem;
-    font-size: 18px;
     justify-content: center;
+    font-size: 16px;
+}
+
+#form-services-wrapper div{
+    flex-basis: 20%;
+    padding: .5rem;
+    background-color: var(--secondaryCardBg);
+    border-radius: 8px;
+    border: 1px solid var(--borderColor);
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    justify-content: center;
+}
+#form-services-wrapper div.active-service-div{
+    border-color: var(--labelTxt);
+    background-color: var(--labelBg);
+}
+
+#form-services-wrapper div img{width: 20px;}
+#form-services-wrapper div p{cursor: pointer; margin: 0;}
+#form-services-wrapper div input{cursor: pointer;}
+#form-services-wrapper div input{
+    accent-color: var(--labelTxt);
+    color-scheme: dark; 
+}
+[data-theme="light"] #form-services-wrapper div input{
+    color-scheme: light;
+}
+
+#form-services-container{
+    margin-bottom: 2rem;
+}
+
+#form-services-container h4{
+    margin-bottom: 0;
+    padding: 1rem;
+    font-size: 24px;
+}
+
+#form-car-selection-wrapper{
+    width: 50%;
+    padding: 1rem;
+}
+#form-car-selection-wrapper h4{font-size: 24px; margin: 0; margin-bottom: .5rem;}
+#form-car-selection-wrapper select{
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: .7rem;
+    border-radius: 8px;
+    border: 1px solid var(--borderColor);
+    background-color: var(--secondaryCardBg);
+    color: var(--secondaryTxt);
+}
+
+
+#form-car-selection-wrapper select:focus, #form-car-selection-wrapper select:focus-visible{
+    
+    outline: 1px solid var(--labelTxt);
+}
+
+
+#form-comment-wrapper{padding: 1rem; width: 50%;}
+#form-comment-wrapper h4{
+    font-size: 24px; margin: 0; margin-bottom: .5rem;
+}
+
+#form-comment-wrapper textarea{
+    resize: none;
+    border: 1px solid var(--borderColor);
+    border-radius: 8px;
+    background-color: var(--secondaryCardBg);
+    width: 100%;
+    color: var(--secondaryTxt);
+    padding: .5rem;
+}
+
+#form-comment-wrapper textarea:focus, #form-comment-wrapper textarea:focus-visible,
+#form-comment-wrapper textarea:active{
+    outline: 1px solid var(--labelTxt);
+}
+
+#booking-form button[type="submit"]{
+    display: block;
+    padding: 1rem;
+    margin: auto;
+    border-radius: 8px;
+    border: 1px solid var(--buttonHoverBg);
+    color: var(--mainTxt);
+    background-color: var(--secondaryButtonBg);
+    font-size: 18px;
+    width: 200px;
+
+    transition: all .2s;
+}
+#booking-form button[type="submit"]:hover{
+    background-color: var(--cardBg);
+    cursor: pointer;
 }
