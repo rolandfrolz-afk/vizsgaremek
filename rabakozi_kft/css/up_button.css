@@ -26,3 +26,18 @@ height: 35px;
     color: var(--upButtonBg);
 
 }
+.ring-svg {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  transform: rotate(-90deg);
+  pointer-events: none;
+}
+.track, .ring { fill: none; stroke-width: 4; }
+.track { stroke: rgba(245,181,22,.25); transition: stroke .25s; }
+.ring {
+  stroke: #f5b516; stroke-linecap: round;
+  stroke-dasharray: 144.5; stroke-dashoffset: 144.5;
+  transition: stroke .25s;
+}
+#up:hover .track { stroke: rgba(0,0,0,.2); }
+#up:hover .ring  { stroke: #000; }
