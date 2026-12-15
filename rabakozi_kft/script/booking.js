@@ -7,7 +7,7 @@ for (const checkbox of serviceCheckboxes) {
     checkbox.addEventListener("click",()=>{
         
         checkbox.checked = !checkbox.checked
-        div.classList.toggle("active-service-div", checkbox.checked)
+        
     })
 }
 
@@ -58,7 +58,7 @@ let calendarMonths =
     12: ["December",31]
 
 }
-let dayNames = ["Vasárnap", "Hétfő", "Kedd","Szerda", "Csütörtök", "Péntek", "Szombat"]
+let dayNames = ["V", "H", "K","Sze", "CS", "P", "Szo"]
 //NAPTÁR ALAPHELYZETE
 
 let currentMonth = currentDate.getMonth() +1
@@ -74,9 +74,9 @@ function setupCurrDate(){
     
         //a korábbi napokat elhalványítjuk és ki is kapcsoljuk
         let className = ""
-        if(index < currentDay){
-            className = "pastDay"
-        }
+        if(index < currentDay){className = "pastDay"}
+        if(d.getDay() === 0){className = "pastDay"}
+
         bookingCalendar.innerHTML += 
         `
         <div class="${className}" id="date_${YEAR}-${currentMonth}-${index}">
@@ -104,6 +104,48 @@ for (let i = 1; i <= calendarMonths[currentMonth][1]; i++) {
     
 }*/
 
+/*NAPOK KIVÁLASZTÁSA*/
+function daySelection(){
+    let days = document.querySelectorAll("#booking-calendar div")
+    
+    for (const day of days) {
+        day.addEventListener("click", ()=>{
+            //leszedjük mindegyikről a kiválasztást jelző designt, hogy csak 1-et lehessen kiválasztani egyszerre
+            for (const unactiveDay of days) {
+                //abban az esetben ne legyen leszedve a design, ha a megnyomott nap és a kitörölendő megegyezik
+                if(unactiveDay === day){continue}
+                unactiveDay.classList.remove("booking-active-day")
+            }
+            //amelyik már elmúlt nap azt ne lehessen kiválasztani
+            if(day.classList.contains("pastDay")){return}
+            day.classList.toggle("booking-active-day")
+        })
+    }
+
+}
+
+/*NAPOK KIRAJZOLÁSA*/
+function calendarRender(){
+    for (let index = 1; index <= calendarMonths[month][1]; index++) {
+        //milyen napra esik
+        let d = new Date(`${YEAR}.${month}.${index}`)
+        let dayName = dayNames[d.getDay()]
+
+        let className = ""
+        if(d.getDay() === 0){className = "pastDay"}
+
+        bookingCalendar.innerHTML += 
+        `
+        <div id="date_${YEAR}-${month}-${index}" class="${className}">
+            <p>${index}</p>
+            <p>${dayName}</p>
+        </div>
+        `
+    }
+    bookingMonthOutput.textContent = YEAR+" "+calendarMonths[month][0]
+    
+}
+
 
 
 /*ELŐRE ÉS VISSZA GOMB*/
@@ -113,6 +155,7 @@ let calendarForwardBtn = document.querySelector("#calendar-forward-btn")
 
 let month = currentMonth    
 calendarForwardBtn.addEventListener("click",()=>{
+    calendarBackBtn.disabled = false
 
     if(month === 12){
         calendarForwardBtn.disabled = true
@@ -124,22 +167,9 @@ calendarForwardBtn.addEventListener("click",()=>{
         setupCurrDate()
         return
     }
-
-    for (let index = 1; index <= calendarMonths[month][1]; index++) {
-        //milyen napra esik
-        let d = new Date(`${YEAR}.${month}.${index}`)
-        let dayName = dayNames[d.getDay()]
-        bookingCalendar.innerHTML += 
-        `
-        <div id="date_${YEAR}-${month}-${index}">
-            <p>${index}</p>
-            <p>${dayName}</p>
-        </div>
-        `
-    }
-    bookingMonthOutput.textContent = YEAR+" "+calendarMonths[month][0]
+    //NAPOK KIRAJZOLÁSA
+    calendarRender()
     
-    calendarBackBtn.disabled = false
 
     /*NAPOK KIVÁLASZTÁSA*/
     daySelection()
@@ -147,6 +177,8 @@ calendarForwardBtn.addEventListener("click",()=>{
 })
 
 calendarBackBtn.addEventListener("click",()=>{
+    calendarForwardBtn.disabled = false
+
     if(month === 1){
         calendarBackBtn.disabled = true
         return
@@ -158,37 +190,13 @@ calendarBackBtn.addEventListener("click",()=>{
         setupCurrDate()
         return
     }
-    for (let index = 1; index <= calendarMonths[month][1]; index++) {
-        //milyen napra esik
-        let d = new Date(`${YEAR}.${month}.${index}`)
-        let dayName = dayNames[d.getDay()]
-        bookingCalendar.innerHTML += 
-        `
-        <div id="date_${YEAR}-${month}-${index}">
-            <p>${index}</p>
-            <p>${dayName}</p>
-        </div>
-        `
-    }
-    bookingMonthOutput.textContent = YEAR+" "+calendarMonths[month][0]
-    calendarForwardBtn.disabled = false
-
+    //NAPOK KIRAJZOLÁSA
+    calendarRender()
+    
+    
     /*NAPOK KIVÁLASZTÁSA*/
     daySelection()
 })
-
-/*NAPOK KIVÁLASZTÁSA*/
-function daySelection(){
-    let days = document.querySelectorAll("#booking-calendar div")
-    
-    for (const day of days) {
-        day.addEventListener("click", ()=>{
-            console.log(day.classList)
-            day.classList.toggle("booking-active-day")
-        })
-    }
-
-}
 
 
 

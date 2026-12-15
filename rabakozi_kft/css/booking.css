@@ -163,19 +163,57 @@
 }
 #booking-calendar div p{margin: 0;}
 #booking-calendar div{
-    flex-basis: 15%;
+    width: 85px;
     padding: 1rem;
     background-color: var(--secondaryCardBg);
-    border: 1px solid var(--borderColor);
+    border: 2px solid var(--borderColor);
     border-radius: 8px;
     cursor: pointer;
 }
 
 #booking-calendar .pastDay{
-    background-color: var(--cardBg);
+    /*background-color: var(--cardBg);*/
+    background: repeating-linear-gradient(
+        135deg,
+        var(--cardBg) 0 7px,   /* 7 px arany */ 
+        var(--secondaryCardBg) 7px 14px /* 7 px sötét */
+    );
+    border-style: dashed;
+
 }
 
 #booking-calendar .booking-active-day{
     border-color: var(--labelTxt);
     background-color: var(--labelBg);
+}
+
+
+
+#booking-calendar-month-button-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#booking-calendar-month-button-wrapper button{
+    border: 1px solid var(--borderColor);
+    border-radius: 50%;
+    width: 30px; height: 30px;
+    background: none;
+
+    cursor: pointer;
+    
+    display: inline-flex;
+    align-items: center;
+    color: var(--mainTxt);
+    
+    transition: all .2s ease-in-out;
+}
+#booking-calendar-month-button-wrapper button:hover{
+    background-color: var(--buttonHoverBg);
+}
+
+#booking-calendar-month-button-wrapper p{
+    font-weight: bold;
+    font-size: 20px;
 }

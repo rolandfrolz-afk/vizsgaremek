@@ -224,9 +224,24 @@
                     <h4>Válaszd ki az időpontot</h4>
 
                     <div id="booking-calendar-wrapper">
-                        <p id="booking-calendar-month"></p>
-                        <button type="button" id="calendar-back-btn"><</button>
-                        <button type="button" id="calendar-forward-btn">></button>
+                        <div id="booking-calendar-month-button-wrapper">
+                            <p id="booking-calendar-month"></p>
+                            <div>
+                                <button type="button" id="calendar-back-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="15 18 9 12 15 6"></polyline>
+                                    </svg>
+                                </button>
+                                <button type="button" id="calendar-forward-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="9 18 15 12 9 6"></polyline>
+                                    </svg>
+                                </button>
+
+                            </div>
+
+                        </div>
+                        
                         <div id="booking-calendar">
                             <!--
                                 <table>
