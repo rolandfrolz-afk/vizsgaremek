@@ -23,11 +23,13 @@
 #booking-form h3{
     font-size: 24px;
     margin-bottom: .5rem;
+    text-align: center;
 }
 
 #booking-form>p:nth-of-type(1){
     margin: 0; margin-bottom: 1rem; 
     color: var(--secondaryTxt);
+    text-align: center;
 
 }
 

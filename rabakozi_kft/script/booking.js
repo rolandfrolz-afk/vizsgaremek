@@ -157,7 +157,7 @@ function daySelection(){
             if(!day.classList.contains("booking-active-day")){selectedDayId = null}
             console.log(selectedDayId)
             
-            //
+            // IDŐPONTOK MEGJELENÍTÉSE
             renderBookingTimes(selectedDayId)
         })
     }
@@ -279,6 +279,7 @@ function renderBookingTimes(dateId){
     }
     let selectedDate = new Date(dateId.split("_")[1])
     let dayNum = selectedDate.getDay()
+
     bookingTimeWrapper.innerHTML = ""
     bookingTimeTitle.style.display = "block"
     //szombat száma: 6
@@ -287,7 +288,7 @@ function renderBookingTimes(dateId){
         for (let index = 0; index < bookingTimes.saturday.length; index++) {
             bookingTimeWrapper.innerHTML += 
             `
-            <div class="booking-calendar-time">
+            <div class="booking-calendar-time" id="time_${bookingTimes.saturday[index]}">
                 <p>${bookingTimes.saturday[index]}</p>
             </div>
             `
