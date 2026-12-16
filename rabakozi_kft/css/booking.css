@@ -139,6 +139,7 @@
 }
 #booking-form button[type="submit"]:hover{
     background-color: var(--cardBg);
+    border-color: var(--menuLinkBorderHover);
     cursor: pointer;
 }
 
@@ -155,15 +156,42 @@
     padding: 1rem;
 }
 
-#booking-calendar{
-    display: flex;
-    flex-flow: wrap row;
-    justify-content: flex-start;
-    gap: 1rem;
+
+#booking-calendar-day-names{
+    width: 60%;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: .5rem;
+    margin: 0 auto;
 }
-#booking-calendar div p{margin: 0;}
-#booking-calendar div{
-    width: 85px;
+#booking-calendar-day-names h5{
+    display: block; margin: 1rem auto;
+    font-size: 20px;
+}
+
+#booking-calendar{
+    width: 60%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: .5rem;
+}
+#booking-calendar div p{
+    display: block;
+    margin: 0; font-size: 20px; 
+    
+}
+
+
+#booking-calendar div {
+    position: relative;
+    width: 75px;
+    height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
     padding: 1rem;
     background-color: var(--secondaryCardBg);
     border: 2px solid var(--borderColor);
@@ -171,7 +199,13 @@
     cursor: pointer;
 }
 
-#booking-calendar .pastDay{
+#booking-calendar div p {
+    margin: 0;
+    font-size: 20px;
+}
+
+
+#booking-calendar .unavailableDay{
     /*background-color: var(--cardBg);*/
     background: repeating-linear-gradient(
         135deg,
@@ -186,7 +220,18 @@
     border-color: var(--labelTxt);
     background-color: var(--labelBg);
 }
+#booking-calendar-month-button-wrapper button.disabled-calendar-btn{cursor: not-allowed;}
 
+#booking-current-day-icon{
+    display: block;
+    background-color: var(--labelTxt);
+    border-radius: 50%;
+    width: 5px; height: 5px;
+
+    position: absolute;
+    left: 50%; transform: translateX(-50%);
+    bottom: 10%;
+}
 
 
 #booking-calendar-month-button-wrapper{
@@ -198,22 +243,71 @@
 #booking-calendar-month-button-wrapper button{
     border: 1px solid var(--borderColor);
     border-radius: 50%;
-    width: 30px; height: 30px;
+    width: 35px; height: 35px;
+    padding: .5rem;
+
     background: none;
 
     cursor: pointer;
     
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     color: var(--mainTxt);
     
     transition: all .2s ease-in-out;
 }
+
+
 #booking-calendar-month-button-wrapper button:hover{
     background-color: var(--buttonHoverBg);
+    border-color: var(--menuLinkBorderHover);
 }
+
 
 #booking-calendar-month-button-wrapper p{
     font-weight: bold;
     font-size: 20px;
+}
+
+
+#booking-calendar-time-title{
+    font-size: 20px;
+    margin-bottom: .5rem;
+    display: none;
+}
+#booking-calendar-time-wrapper{
+    display: flex;
+    flex-flow: wrap row;
+    gap: 1rem;
+}
+
+.booking-calendar-time{
+    border: 1px solid var(--borderColor);
+    border-radius: 20px;
+    background-color: var(--secondaryCardBg);
+    
+    width: fit-content;
+    padding: .5rem 1.5rem;
+
+    cursor: pointer;
+}
+.booking-calendar-time p{
+    margin: 0;
+}
+#booking-calendar-time-wrapper .booking-active-time{
+    border-color: var(--labelTxt);
+    background-color: var(--labelBg);
+}
+
+#booking-calendar-time-wrapper .unavailableTime{
+    /*background-color: var(--cardBg);*/
+    background: repeating-linear-gradient(
+        135deg,
+        var(--cardBg) 0 7px,   /* 7 px arany */ 
+        var(--secondaryCardBg) 7px 14px /* 7 px sötét */
+    );
+    text-decoration: line-through;    
+    border: 2px dashed var(--borderColor);
+
 }

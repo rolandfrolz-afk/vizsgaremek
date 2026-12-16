@@ -221,19 +221,18 @@
                 </article>
 
                 <article id="booking-calendar-container">
-                    <h4>Válaszd ki az időpontot</h4>
-
+                    <h4>Válaszd ki az időpontot <span>(kötelező)</span></h4> 
                     <div id="booking-calendar-wrapper">
                         <div id="booking-calendar-month-button-wrapper">
                             <p id="booking-calendar-month"></p>
                             <div>
                                 <button type="button" id="calendar-back-btn">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
                                         <polyline points="15 18 9 12 15 6"></polyline>
                                     </svg>
                                 </button>
                                 <button type="button" id="calendar-forward-btn">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
                                     <polyline points="9 18 15 12 9 6"></polyline>
                                     </svg>
                                 </button>
@@ -242,27 +241,38 @@
 
                         </div>
                         
+                        <div id="booking-calendar-day-names">
+                            <h5>H</h5>
+                            <h5>K</h5>
+                            <h5>Sze</h5>
+                            <h5>Cs</h5>
+                            <h5>P</h5>
+                            <h5>Szo</h5>
+                            <h5>V</h5>
+                        </div>
                         <div id="booking-calendar">
                             <!--
-                                <table>
-                                    <thead>
-                                        <tr>
-                                            <th>H</th>
-                                            <th>K</th>
-                                            <th>Sze</th>
-                                            <th>CS</th>
-                                            <th>P</th>
-                                            <th>Szo</th>
-                                            <th>V</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-    
-                                    </tbody>
-                                </table>
-                            
+                            PÉLDA EGY DIV-re, JS-ből töltve
+                            `
+                            <div id="date_${YEAR}-${month}-${index}" class="${className}">
+                                <p>${index}</p>
+                            </div>
+                            `
+
                             -->
                         </div>
+                    </div>
+
+
+                    <h5 id="booking-calendar-time-title">Szabad időpontok</h5>
+                    <div id="booking-calendar-time-wrapper">
+                        <!-- PÉLDA EGY DIV-re, JS-ből betöltve
+
+                            <div class="booking-calendar-time">
+                                <p>${bookingTimes.workday[index]}</p>
+                            </div>
+                        
+                        -->
                     </div>
 
                 </article>
