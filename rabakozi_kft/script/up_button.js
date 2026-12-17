@@ -18,7 +18,7 @@ window.onscroll=()=>{
     }
 }
 
-const ring = document.querySelector('.ring');
+const ring = document.querySelector(' .ring');
 const C = 144.5; // 2·π·23
 
 addEventListener('scroll', () => {
