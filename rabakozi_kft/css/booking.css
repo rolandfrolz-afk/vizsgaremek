@@ -215,7 +215,7 @@
         var(--secondaryCardBg) 7px 14px /* 7 px sötét */
     );
     border-style: dashed;
-
+    opacity: 60%;
 }
 
 #booking-calendar .booking-active-day{
