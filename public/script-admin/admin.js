@@ -38,3 +38,4 @@ for (const link of navLinks) {
         document.querySelector(`#${link.id.split("-")[0]}-section`).style.display = "block"
     })
 }
+

@@ -8,6 +8,7 @@
             "email": "tomika123@gmail.com",
             "phone_number": "+36 30 123 4567"
         },
+
         "car":
         {
             "brand": "BMW",
@@ -15,11 +16,13 @@
             "model_year": "1997",
             "plate_number": "LAZ-909"
         },
+
         "services": ["Gumicsere", "Kiegyensúlyozás"],
         "booked_at": "2026.08.22-14:25",
         "appointment_date": "2026.08.25-10:00",
         "status": "Megerősítve"
     },
+    
     {
     "id": 2,
     "user": {
