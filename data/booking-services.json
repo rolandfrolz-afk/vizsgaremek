@@ -18,7 +18,7 @@
         "services": ["Gumicsere", "Kiegyensúlyozás"],
         "booked_at": "2026.08.22-14:25",
         "appointment_date": "2026.08.25-10:00",
-        "status": "confirmed"
+        "status": "Megerősítve"
     },
     {
     "id": 2,
@@ -37,7 +37,7 @@
     "services": ["Gumicsere"],
     "booked_at": "2026.10.12-09:14",
     "appointment_date": "2026.10.20-08:30",
-    "status": "completed"
+    "status": "Elutasítva"
   },
   {
     "id": 3,
@@ -56,7 +56,7 @@
     "services": ["Javítás", "Kiegyensúlyozás"],
     "booked_at": "2026.10.28-18:47",
     "appointment_date": "2026.11.03-13:00",
-    "status": "completed"
+    "status": "Megerősítve"
   },
   {
     "id": 4,
@@ -75,7 +75,7 @@
     "services": ["Gumicsere", "Kiegyensúlyozás", "Tárolás"],
     "booked_at": "2026.11.02-11:05",
     "appointment_date": "2026.11.06-15:30",
-    "status": "completed"
+    "status": "Függőben"
   },
   {
     "id": 5,
@@ -94,7 +94,7 @@
     "services": ["Értékesítés", "Gumicsere"],
     "booked_at": "2026.11.16-20:22",
     "appointment_date": "2026.11.24-09:00",
-    "status": "cancelled"
+    "status": "Elutasítva"
   },
   {
     "id": 6,
@@ -113,7 +113,7 @@
     "services": ["Javítás"],
     "booked_at": "2026.12.28-16:38",
     "appointment_date": "2026.12.30-11:00",
-    "status": "confirmed"
+    "status": "Megerősítve"
   },
   {
     "id": 7,
@@ -132,7 +132,7 @@
     "services": ["Értékesítés", "Kiegyensúlyozás"],
     "booked_at": "2026.12.29-08:12",
     "appointment_date": "2027.01.05-14:00",
-    "status": "pending"
+    "status": "Függőben"
   },
   {
     "id": 8,
@@ -151,7 +151,7 @@
     "services": ["Gumicsere", "Javítás", "Tárolás"],
     "booked_at": "2026.12.21-12:56",
     "appointment_date": "2027.01.08-10:30",
-    "status": "confirmed"
+    "status": "Megerősítve"
   }
   
 ]

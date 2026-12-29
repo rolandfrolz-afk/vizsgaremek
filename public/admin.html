@@ -4,40 +4,112 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin - Rábaközi Gumiszerviz</title>
-    <link rel="stylesheet" href="./css/admin.css">
+    <link rel="stylesheet" href="./css-admin/admin.css">
+    <link rel="stylesheet" href="./css-admin/booking.css">
 </head>
 <body>
     
     <nav>
-
+        <!-- <a href="./index.html" target="_blank" id="main_page_btn">Vissza a főoldalra</a> -->
         <article id="nav-logo">
-
             <img src="./pics/logo.svg" alt="">
-            
         </article>
 
         <ul>
             <li id="main_menu-link" class="activeLink"><img src="./pics/home.svg" alt="">Főoldal</li>
             <li id="booking-link"><img src="./pics/calendar-icon.svg" alt="">Időpontfoglalás</li>
             <li id="popup-link"><img src="./pics/clapperboard.svg" alt=""> Reklám szerkesztés</li>
-            <a href="./index.html" target="_blank">Vissza a főoldalra</a>
+            
         </ul>
 
     </nav>
 
     <main>
         <section id="main_menu-section">
-            <h2>Üdvözöljük az admin felületen</h2>
+            <h2 class="section-title">Üdvözöljük az admin felületen</h2>
         </section>
 
         <section id="booking-section">
-            <h2>Időpontfoglalások</h2>
+            <h2 class="section-title">Időpontfoglalások</h2>
+
+            <div id="bookings-wrapper">
+
+                <div class="booking-card">
+                    
+
+                    <div class="id-status-wrapper">
+                        <span class="booking-id">#1</span>
+                        <p class="status confirmed">Megerősítve</p>
+                    </div>
+
+                    <div class="main-data-wrapper">
+
+                        <div class="date-user-car-wrapper">
+                            <div class="date-data">
+                                <p class="date">2026.08.25</p>
+                                <p class="day-name">Kedd</p>
+                                <p class="time">10:00</p>
+                            </div>
+    
+                            <div class="user-car-data">
+        
+                                <div class="user-data">
+                                    <p class="data-title">Ügyfél</p>
+                                    <h3>Rábaközi Tamás</h3>
+                                    <p>+36 30 123 4567</p>
+                                    <p>tomika123@gmail.com</p>
+                                </div>
+        
+                                <div class="car-data">
+                                    <p class="data-title">Autó</p>
+                                    <div>
+                                        <p class="plate-number">LAZ-909</p>
+                                        <h3>BMW E36</h3>
+                                        <p>1997</p>
+    
+                                    </div>
+                                </div>
+        
+                            </div>
+
+                        </div>
+
+                        <div class="service-data">
+                            <p class="data-title">Szolgáltatások</p>
+                            <div>
+                                <p>Gumicsere</p>
+                                <p>Kiegyensúlyozás</p>
+                            </div>
+
+                        </div>
+
+                        <div class="accept-cancel-btn-wrapper">
+                            <button class="accept-btn" id="id-accept-btn">✅</button>
+                            <button class="cancel-btn" id="id-cancel-btn">❌</button>
+                        </div>
+                    </div>
+                    
+                    <div class="booked-at-wrapper">
+                        <p class="booked-at-title">Leadva</p>
+                        <p class="booked-at-time">2026.08.22 14:25</p>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+
         </section>
         
         <section id="popup-section">
 
             
-            <h2 id="modifier-title">Felugró reklám szerkesztése</h2>
+            <h2 class="section-title">Felugró reklám szerkesztése</h2>
             
             <div id="popup-preview-wrapper">
                 
@@ -92,6 +164,6 @@
     </main>
 
 
-<script src="./script/admin.js"></script>
+<script src="./script-admin/admin.js"></script>
 </body>
 </html>
