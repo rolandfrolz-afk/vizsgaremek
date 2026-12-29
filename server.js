@@ -7,8 +7,16 @@ app.use(express.static(__dirname + "/public"));
 
 // The list for our screen. For now it comes from the JSON file.
 // Later this line will ask the database instead.
+
+
+
 app.get("/api/admin-booking", (req, res) => {
-  res.sendFile(__dirname + "/data/booking-services.json");
+    try{
+        res.sendFile(__dirname + "/data/booking-services.json");
+    }
+    catch(err){
+        res.status(500).json({ error: "Szerver hiba, próbálja újra!"});
+    }
 });
 
 app.listen(3000, () => {
