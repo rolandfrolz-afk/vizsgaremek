@@ -1,0 +1,157 @@
+[
+    {
+        "id": 1,
+        "user": 
+        {
+            "last_name": "Rábaközi",
+            "first_name": "Tamás",
+            "email": "tomika123@gmail.com",
+            "phone_number": "+36 30 123 4567"
+        },
+        "car":
+        {
+            "brand": "BMW",
+            "model": "E36",
+            "model_year": "1997",
+            "plate_number": "LAZ-909"
+        },
+        "services": ["Gumicsere", "Kiegyensúlyozás"],
+        "booked_at": "2026.08.22-14:25",
+        "appointment_date": "2026.08.25-10:00",
+        "status": "confirmed"
+    },
+    {
+    "id": 2,
+    "user": {
+      "last_name": "Kovács",
+      "first_name": "Eszter",
+      "email": "kovacs.eszter@example.com",
+      "phone_number": "+36 20 234 5678"
+    },
+    "car": {
+      "brand": "Suzuki",
+      "model": "Swift",
+      "model_year": "2015",
+      "plate_number": "MRT-482"
+    },
+    "services": ["Gumicsere"],
+    "booked_at": "2026.10.12-09:14",
+    "appointment_date": "2026.10.20-08:30",
+    "status": "completed"
+  },
+  {
+    "id": 3,
+    "user": {
+      "last_name": "Nagy",
+      "first_name": "Gábor",
+      "email": "nagy.gabor@example.com",
+      "phone_number": "+36 70 345 6789"
+    },
+    "car": {
+      "brand": "Volkswagen",
+      "model": "Golf",
+      "model_year": "2012",
+      "plate_number": "LKD-137"
+    },
+    "services": ["Javítás", "Kiegyensúlyozás"],
+    "booked_at": "2026.10.28-18:47",
+    "appointment_date": "2026.11.03-13:00",
+    "status": "completed"
+  },
+  {
+    "id": 4,
+    "user": {
+      "last_name": "Szabó",
+      "first_name": "Péter",
+      "email": "szabo.peter@example.com",
+      "phone_number": "+36 30 456 7890"
+    },
+    "car": {
+      "brand": "Škoda",
+      "model": "Octavia",
+      "model_year": "2019",
+      "plate_number": "RKA-526"
+    },
+    "services": ["Gumicsere", "Kiegyensúlyozás", "Tárolás"],
+    "booked_at": "2026.11.02-11:05",
+    "appointment_date": "2026.11.06-15:30",
+    "status": "completed"
+  },
+  {
+    "id": 5,
+    "user": {
+      "last_name": "Tóth",
+      "first_name": "Anna",
+      "email": "toth.anna@example.com",
+      "phone_number": "+36 20 567 8901"
+    },
+    "car": {
+      "brand": "Opel",
+      "model": "Astra",
+      "model_year": "2010",
+      "plate_number": "KXP-804"
+    },
+    "services": ["Értékesítés", "Gumicsere"],
+    "booked_at": "2026.11.16-20:22",
+    "appointment_date": "2026.11.24-09:00",
+    "status": "cancelled"
+  },
+  {
+    "id": 6,
+    "user": {
+      "last_name": "Horváth",
+      "first_name": "László",
+      "email": "horvath.laszlo@example.com",
+      "phone_number": "+36 70 678 9012"
+    },
+    "car": {
+      "brand": "Ford",
+      "model": "Focus",
+      "model_year": "2017",
+      "plate_number": "PFN-261"
+    },
+    "services": ["Javítás"],
+    "booked_at": "2026.12.28-16:38",
+    "appointment_date": "2026.12.30-11:00",
+    "status": "confirmed"
+  },
+  {
+    "id": 7,
+    "user": {
+      "last_name": "Varga",
+      "first_name": "Katalin",
+      "email": "varga.katalin@example.com",
+      "phone_number": "+36 30 789 0123"
+    },
+    "car": {
+      "brand": "Toyota",
+      "model": "Yaris",
+      "model_year": "2021",
+      "plate_number": "SVE-945"
+    },
+    "services": ["Értékesítés", "Kiegyensúlyozás"],
+    "booked_at": "2026.12.29-08:12",
+    "appointment_date": "2027.01.05-14:00",
+    "status": "pending"
+  },
+  {
+    "id": 8,
+    "user": {
+      "last_name": "Kiss",
+      "first_name": "Bence",
+      "email": "kiss.bence@example.com",
+      "phone_number": "+36 20 890 1234"
+    },
+    "car": {
+      "brand": "Audi",
+      "model": "A4",
+      "model_year": "2008",
+      "plate_number": "LBH-378"
+    },
+    "services": ["Gumicsere", "Javítás", "Tárolás"],
+    "booked_at": "2026.12.21-12:56",
+    "appointment_date": "2027.01.08-10:30",
+    "status": "confirmed"
+  }
+  
+]
