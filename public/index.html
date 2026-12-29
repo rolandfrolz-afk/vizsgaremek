@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css" type="text/css">
+    <link rel="stylesheet" href="./css/style-nav.css" type="text/css">
+    <link rel="stylesheet" href="./css/about.css" type="text/css">
+    <link rel="stylesheet" href="./css/feedback.css" type="text/css">
+    <link rel="stylesheet" href="./css/services.css" type="text/css">
+    <link rel="stylesheet" href="./css/footer.css" type="text/css">
+    <link rel="stylesheet" href="./css/dialog.css" type="text/css">
+    <title>Rábaközi Gumiszerviz</title>
+    
+</head>
+<body>
+    
+    <nav>       
+        
+        
+
+        <section id="nav-logo">
+
+            <a href="#"><img src="./pics/logo.svg" alt=""></a>
+            
+        </section>
+        
+        
+        <ul id="hamburger-menu">
+            <div id="themeButton-position-wrapper">
+                <div id="themeButton-wrapper">
+                    <button id="lightmodeButton"><img src="./pics/lightmode-icon.svg" alt="Világos mód gomb"></button>
+                    <button id="darkmodeButton"><img src="./pics/darkmode-icon.svg" alt="Sötét mód gomb"></button>
+        
+                </div>
+            </div>
+
+            <li id="hamburger-nav-logo-item"><a id="hamburger-nav-logo" href="#"><img src="./pics/logo.svg" alt=""></a></li>
+            <li class="hamburger-nav-elements first-li"><a href="#about-jump">Rólunk</a></li><!-- A logo legyen amire rákattintva a főoldalra jutunk -->
+            <li class="hamburger-nav-elements"><a href="#services-jump">Szolgáltatások</a></li>
+            <li class="hamburger-nav-elements"><a href="#booking-jump">Időpont foglalás</a></li>
+            <li class="hamburger-nav-elements last-li"><a href="#footer-jump">Kapcsolat</a></li>
+            
+            
+
+            <div id="signin-signup-wrapper">
+                <button id="signin-btn"><img src="./pics/login-btn-icon.svg" alt="bejelentkezés ikon">Bejelentkezés</button>
+                <p>Még nincs fiókod? <a href="#" id="signup-btn">Regisztráció</a></p>
+            </div>
+        </ul>
+
+        
+
+        <button id="loginButton"><img src="./pics/login-icon.svg" alt="Profil ikon"></button>
+
+        <button id="hamburgerButton" type="button" aria-controls="hamburger-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        
+        <div class="pattern"></div> <!-- CSS a nav css-ben -->
+    </nav>
+    
+    <main>
+        <h1>Rábaközi Gumiszerviz</h1>
+        
+
+        <dialog id="discount-dialog">
+            <button class="discount-exit-btn">
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="discount-badge">
+                <img src="./pics/discount-badge.svg" alt="Akció ikon">
+            </div>
+
+            <h2>AKCIÓ</h2>
+            <h3 class="discount-quantity">-20%</h3>
+            <h4 class="discount-title">Szezonváltó gumicsere</h4>
+            <p class="discount-desc">Az akció rövid leírása itt jelenik meg.</p>
+
+            <span class="discount-divider"></span>
+
+            <div class="discount-time-wrapper">
+                <img src="./pics/yellow-time-icon.svg" alt="Naptár ikon">
+                <p>Érvényes 2026. december 31-ig</p>
+            </div>
+
+            <a href="#booking"><img src="./pics/calendar-icon.svg" alt="Naptár ikon"> Időpontfoglalás</a>
+            <button class="later-btn">Később</button>
+        </dialog>
+
+        <div class="jump" id="about-jump"></div>
+        <section id="about">
+            <div id="about-wrapper">
+                <article class="about-text">
+                    <h2>Rólunk</h2>
+                    <span class="yellow-divider-about"></span>
+                    <h3>Biztonságosan úton –<br><span>gyorsan és megbízhatóan</span></h3>
+                    <p>Családi vállalkozásként több mint 20 éve kínálunk<br>minőségi gumiabroncsokat és gyors szervizt.</p>
+                    <div id="about-btn">
+                        <a href="#booking"><img src="./pics/calendar-icon.svg" alt="Naptár ikon"> Időpontfoglalás</a>
+                        <a href="tel:+3622502722"><img src="./pics/telephone-icon.svg" alt="Telefon ikon"> +36 22 502 722</a>
+                    </div>
+                </article>
+                
+                <article class="about-info">
+                    <a>
+                        <h3>20+</h3>
+                        <p>év tapasztalat</p>
+                    </a>
+                    <a href="#feedbacks-jump">
+                        <!--FELTÖLTVE INNEN: about.js -->
+                        <h3 id="about-google-rating"></h3>
+                        <p id="about-google-rating-paragraph"><span id="about-google-rating-count"></span><span class="dot-divider">&middot;</span><span class="about-google-rating-label">Google értékelés</span></p>
+                    </a>
+                    <a href="#services-jump">
+                        <h3>4</h3>
+                        <p>Fő szolgáltatás</p>
+                    </a>
+                    <a href="#footer-jump">
+                        <h3>H–Sz</h3>
+                        <p>nyitva tartunk</p>
+                    </a>
+                    
+                </article>
+
+            </div>
+            
+            
+        </section>
+        
+        <!-- Szolgáltatások section -->
+         <div class="jump" id="services-jump"></div>
+        <section id="services">
+            <div class="services-container">
+                <div class="services-heading">
+                    <h2 id="services-title">Szolgáltatások</h2>
+                    <span class="services-label">Minden, ami a kerekekhez kell</span>
+                </div>
+                
+                <div class="services-grid">
+                    <article class="service-card">
+                        <span class="service-icon"><img src="./pics/ertekesites.svg" alt=""></span>
+                        <h3>Értékesítés</h3>
+                        <p>Gumiabroncsok és keréktárcsák</p>
+                    </article>
+                    
+                    <article class="service-card">
+                        <span class="service-icon"><img src="./pics/csere-es-javitas.svg" alt=""></span>
+                        <h3>Csere és javítás</h3>
+                        <p>Gyors, szakszerű munka</p>
+                    </article>
+                    
+                    <article class="service-card">
+                        <span class="service-icon"><img src="./pics/kiegyensulyozas.svg" alt=""></span>
+                        <h3>Kiegyensúlyozás</h3>
+                        <p>Rezgésmentes futás</p>
+                    </article>
+                    
+                    <article class="service-card">
+                        <span class="service-icon"><img src="./pics/tarolas.svg" alt=""></span>
+                        <h3>Tárolás</h3>
+                        <p>Szezonális gumitárolás</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        
+        <div class="jump" id="feedbacks-jump"></div>
+        <section id="feedbacks">
+            <h2>Vélemények</h2>
+            <span class="yellow-divider"></span>
+            <span class="feedback-label">Ügyfeleink mondták</span>
+
+            <div id="feedback-info">
+                <h3 class="feedback-info-title">
+                    <!--FELTÖLTVE AZ about.js-ből-->
+                </h3>
+                <span class="feedback-info-divider"></span>
+                <a href="https://www.google.com/search?sca_esv=3ddd13017353c9d1&sxsrf=APpeQnsONHMDVvzVgMJyTVKmBP2RNWLJsw:1792338738534&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rBUuGXH3xcYr7lh7H2gExbpZs4I_R1N2YSsDWb1B4oYud5fOxIAVlVREhnDp__PfFWIOKAI8L0BZG71o_B2rPy6ciH2LflnD3YdUDEOFsTxWhcmUh6CYTd2POy1R3YLt8-_Pa1g&q=R%C3%A1bak%C3%B6zi+Kft.+V%C3%A9lem%C3%A9nyek&si=APenkKn5T4YN59srr511wD6k6Pufj9DEzRUvB1XJSwUeeT5afrBkAPcyHfmrdLWpPgT3Q9XhXGZ1wdll4ILAFklapkbK2sF7kXq5m69tDj-7uVhgredObFpx1z4KG0DLxYcuxSacLHgNaBUX0AEab6WDRGNjPBjDHw%3D%3D&hl=hu-HU&sa=X&ved=2ahUKEwix6c6O9sOXAxWOA9sEHSJ-BGwQ_4MLegQIPxAO&biw=1536&bih=695&dpr=1.25" class="feedback-info-button" target="_blank"><img src="./pics/google-icon.svg" alt="Google ikon"> Összes vélemény</a>
+            </div>
+            
+            <div id="feedback-wrapper">
+                <!--
+                PÉLDA EGY KÁRTYÁRA - MINDEGYIK AZ about.js-ből van betöltve
+
+                <article class="feedback-item">
+                    <img src="./pics/feedback-profil.svg" alt="Profilkep ikon" class="feedback-item-prfile">
+                    <h3>Név <p class="feedback-item-rating"><img src="./pics/ertekeles-csillag.svg" alt=""></p></h3>
+                    <span class="feedback-item-divider"></span>
+                    <p class="feedback-item-desc">,,Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa recusandae facere laborum quod iusto esse, perspiciatis facilis repellat placeat eligendi nesciunt cumque quae excepturi quas mollitia natus veritatis libero et!"</p>
+                    <span class="feedback-item-divider"></span>
+                    <p class="feedback-item-time"><img src="./pics/feedback-time.svg" alt="Ora ikon"> ${review?.relativePublishTimeDescription}</p>
+                </article>
+                -->
+                
+                
+            </div>
+
+        </section>
+
+
+
+        
+    </main>
+    
+    <div class="jump" id="footer-jump"></div>
+    <footer id="footer">
+        <h2>Kapcsolat</h2>
+        <span class="yellow-divider"></span>
+        <span class="footer-label">Elérhetőségeink</span> <!-- vagy valami más bullshit szöveg-->
+
+        <address>
+            <section class="contact-card">
+                
+                <h3>Elérhetőségek</h3>
+                <span class="card-title-divider"></span>
+                
+                <p class="contact-info"><img src="./pics/map-marker-icon.svg" alt=""> 8000 Székesfehérvár, Budai út 326.</p>
+                <span class="contact-contact-divider"></span>
+                
+                <p class="contact-info"><img src="./pics/telephone-icon.svg" alt="">+36 22 502 722</p>
+                <span class="contact-contact-divider"></span>
+                
+                <p class="contact-info"><img src="./pics/email-icon.svg" alt=""><a href="mailto:rabakozi-akos@t-online.hu">rabakozi-akos@t-online.hu</a></p>
+            </section>
+            
+            
+            <section class="contact-card contact-card-middle">
+               
+                <h3>Nyitvatartás</h3>
+                <span class="card-title-divider"></span>
+                
+                <div id="open-toggle">
+                    <div id="open-wrapper">
+                        <div id="dot"></div>
+                        <p id="open-toggle-text"></p>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <p class="opening-day">Hétfő-Péntek: </p>
+                    <span class="contact-hours-divider"></span>
+                    <p class="opening-hours">8:00-17:00</p>
+                </div>
+                <span class="contact-opening-divider"></span>
+
+                <div class="row">
+                    <p class="opening-day">Szombat:</p>
+                    <span class="contact-hours-divider"></span>
+                    <p class="opening-hours">8:00-12:00</p>
+                </div>
+                <span class="contact-opening-divider"></span>
+
+                <div class="row">
+                    <p class="opening-day-sunday">Vasárnap:</p>
+                    <span class="contact-hours-divider"></span>
+                    <p class="opening-hours-sunday">Zárva</p>
+                </div>
+
+
+            </section>
+
+            <section class="contact-card">
+                
+                <h3>Kövess minket!</h3>
+                <span class="card-title-divider"></span>
+                <p>Híreink és ajánlataink a Facebookon!</p>             
+                <p>Facebook: <a href="https://www.facebook.com/rabakozigumiszerviz" target="_blank">Rábaközi Gumiszerviz</a></p>
+                <!--
+                    <a class="kartya" href="https://facebook.com/oldalad" target="_blank" rel="noopener">
+                    <span class="ikon">f</span>
+                    <span class="szoveg">
+                        <strong>Facebook</strong>
+                        <small>Rábaközi Gumiszerviz</small>
+                    </span>
+                    <span class="nyil">↗</span>
+                    </a>
+
+                    <a class="kartya" href="https://g.page/r/..." target="_blank" rel="noopener">
+                    <span class="ikon">G</span>
+                    <span class="szoveg">
+                        <strong>Google</strong>
+                        <small>4.9 · 86 értékelés</small>
+                    </span>
+                    <span class="nyil">↗</span>
+                    </a>
+
+                    <a class="kartya" href="https://www.google.com/maps/dir/?api=1&destination=CÍM+ITT" target="_blank" rel="noopener">
+                    <span class="ikon">📍</span>
+                    <span class="szoveg">
+                        <strong>Útvonal</strong>
+                        <small>Megnyitás a térképen</small>
+                    </span>
+                    <span class="nyil">↗</span>
+                    </a>-->
+            </section>
+
+        </address>
+
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2711.047127148534!2d18.461515876775042!3d47.196090116234394!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4769f81e333c2ecd%3A0xa54d6adbbb97be2f!2zUsOhYmFrw7Z6aSBLZnQu!5e0!3m2!1shu!2shu!4v1791189176371!5m2!1shu!2shu"style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+    </footer>
+    <div class="pattern"></div> <!-- CSS a nav css-ben -->
+
+    
+
+
+    
+    
+    
+    
+
+    
+   
+   
+
+    
+    
+    
+<script src="./script/footer.js"></script>
+<script src="./script/nav.js"></script>
+<script src="./script/ratings.js"></script>
+<script src="./script/discount.js"></script>
+</body>
+</html>

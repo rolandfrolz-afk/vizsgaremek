@@ -1,0 +1,27 @@
+{
+  "name": "vizsgamunka",
+  "version": "1.0.0",
+  "description": "Team number: 5\r App's name: Rábaközi KFT\r The webApp primary function is to provide booking for the existing Rábaközi KFT tyre shop.\r Members: \r Horváth Roland https://rolandfrolz-afk.github.io/vizsgaremek/pages/horvath-roland.html, \r Rábaközi Tamás https://rolandfrolz-afk.github.io/vizsgaremek/pages/rabakozi-tamas.html\r Schneider Zétény https://rolandfrolz-afk.github.io/vizsgaremek/pages/schneider-zeteny.html\r Leader: Horváth Roland",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rolandfrolz-afk/vizsgamunka.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rolandfrolz-afk/vizsgamunka/issues"
+  },
+  "homepage": "https://github.com/rolandfrolz-afk/vizsgamunka#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
