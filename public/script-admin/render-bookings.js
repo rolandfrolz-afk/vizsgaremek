@@ -21,6 +21,44 @@ async function getBookings() {
             else if(booking.status==="Elutasítva") {
                 status_class="cancelled"
             }
+
+            let service_value=""
+            for (const element of booking.services) {
+                if (element=="Gumicsere") {
+                    service_value="<p>Gumicsere</p>"
+                }
+                else if (element=="Kiegyensúlyozás") {
+                    service_value+="<p>Kiegyensúlyozás</p>"
+                    
+                }
+                else if (element=="Javítás"){
+                    service_value+="<p>Javítás</p>"
+                }
+                else if (element=="Tárolás") {
+                    service_value+="<p>Tárolás</p>"
+                    
+                }
+                else if(element=="Értékesítés"){
+                    service_value+="<p>Értékesítés</p>"
+               }
+
+            }
+
+            let bookingDate = new Date(booking.appointment_date)
+            let dayName = bookingDate.toLocaleDateString("hu-HU", { weekday: "long" });
+            let hours = bookingDate.getHours().toString().padStart(2, '0');
+            let minutes = bookingDate.getMinutes().toString().padStart(2, '0');
+            let time = `${hours}:${minutes}`;
+            let capDayName= dayName.charAt(0).toLocaleUpperCase()+dayName.slice(1)
+            
+            
+                
+            const date = booking.appointment_date;
+            const index = date.indexOf("-");
+
+            const day = date.slice(0, index);    // "2026.11.24"
+            const sliced_hour = date.slice(index + 1);  // "09:00"
+                 
                 
             
 
@@ -37,9 +75,9 @@ async function getBookings() {
 
                         <div class="date-user-car-wrapper">
                             <div class="date-data">
-                                <p class="date">${booking.appointment_date}</p>
-                                <p class="day-name">Kedd</p>    
-                                <p class="time">10:00</p>
+                                <p class="date">${day}-${sliced_hour}</p>
+                                <p class="day-name">${capDayName}</p>    
+                                <p class="time">${time}</p>
                             </div>
     
                             <div class="user-car-data">
@@ -68,8 +106,8 @@ async function getBookings() {
                         <div class="service-data">
                             <p class="data-title">Szolgáltatások</p>
                             <div>
-                                <p>Gumicsere</p>
-                                <p>Kiegyensúlyozás</p>
+                                ${service_value}
+                                
                             </div>
 
                         </div>
